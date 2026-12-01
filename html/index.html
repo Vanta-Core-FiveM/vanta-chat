@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>vanta-chat</title>
+<link rel="stylesheet" href="vanta.css">
+<link rel="stylesheet" href="chat.css">
+</head>
+<body class="v-root">
+    <div class="chat" id="chat">
+        <div class="chat__messages" id="messages"></div>
+        <div class="chat__bar is-hidden" id="bar">
+            <nav class="chat__tabs" id="tabs"></nav>
+            <div class="chat__suggest is-hidden" id="suggest"></div>
+            <form class="chat__input" id="form" autocomplete="off">
+                <span class="chat__channel" id="channel"></span>
+                <input id="input" type="text" spellcheck="false" autocomplete="off">
+                <button type="button" class="chat__gear" id="gear" title="Chat settings"></button>
+            </form>
+            <div class="chat__settings is-hidden" id="settings"></div>
+        </div>
+    </div>
+    <div class="announce is-hidden" id="announce"></div>
+    <script src="app.js"></script>
+</body>
+</html>
